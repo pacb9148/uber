@@ -5,15 +5,15 @@ import { ButtonProps } from "@/types/type";
 const getBgVariantStyle = (variant: ButtonProps["bgVariant"]) => {
   switch (variant) {
     case "secondary":
-      return "bg-gray-500";
+      return "bg-black";
     case "danger":
       return "bg-red-500";
     case "success":
       return "bg-green-500";
     case "outline":
-      return "bg-transparent border-neutral-300 border-[0.5px]";
+      return "bg-transparent border-primary-500 border-2";
     default:
-      return "bg-[#0286FF]";
+      return "bg-primary-500";
   }
 };
 
@@ -22,13 +22,13 @@ const getTextVariantStyle = (variant: ButtonProps["textVariant"]) => {
     case "primary":
       return "text-black";
     case "secondary":
-      return "text-gray-100";
-    case "danger":
-      return "text-red-100";
-    case "success":
-      return "text-green-100";
-    default:
       return "text-white";
+    case "danger":
+      return "text-white";
+    case "success":
+      return "text-white";
+    default:
+      return "text-black";
   }
 };
 

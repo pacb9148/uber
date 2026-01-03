@@ -24,10 +24,10 @@ const RideLayout = ({
   return (
     <GestureHandlerRootView className="flex-1">
       <View className="flex-1 bg-white">
-        <View className="flex flex-col h-screen bg-blue-500">
+        <View className="flex flex-col h-screen bg-black">
           <View className="flex flex-row absolute z-10 top-16 items-center justify-start px-5">
             <TouchableOpacity onPress={() => router.back()}>
-              <View className="w-10 h-10 bg-white rounded-full items-center justify-center">
+              <View className="w-10 h-10 bg-primary-500 rounded-full items-center justify-center">
                 <Image
                   source={icons.backArrow}
                   resizeMode="contain"
@@ -35,7 +35,7 @@ const RideLayout = ({
                 />
               </View>
             </TouchableOpacity>
-            <Text className="text-xl font-JakartaSemiBold ml-5">
+            <Text className="text-xl font-JakartaSemiBold ml-5 text-primary-500">
               {title || "Go Back"}
             </Text>
           </View>

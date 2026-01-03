@@ -53,15 +53,15 @@ const BookRide = () => {
             </View>
           </View>
 
-          <View className="flex flex-col w-full items-start justify-center py-3 px-5 rounded-3xl bg-general-600 mt-5">
-            <View className="flex flex-row items-center justify-between w-full border-b border-white py-3">
+          <View className="flex flex-col w-full items-start justify-center py-3 px-5 rounded-3xl bg-primary-100 border-2 border-primary-500 mt-5">
+            <View className="flex flex-row items-center justify-between w-full border-b border-primary-300 py-3">
               <Text className="text-lg font-JakartaRegular">Ride Price</Text>
-              <Text className="text-lg font-JakartaRegular text-[#0CC25F]">
+              <Text className="text-lg font-JakartaBold text-black">
                 ${driverDetails?.price}
               </Text>
             </View>
 
-            <View className="flex flex-row items-center justify-between w-full border-b border-white py-3">
+            <View className="flex flex-row items-center justify-between w-full border-b border-primary-300 py-3">
               <Text className="text-lg font-JakartaRegular">Pickup Time</Text>
               <Text className="text-lg font-JakartaRegular">
                 {formatTime(driverDetails?.time!)}
