@@ -1,0 +1,16 @@
+{
+  "buildCommand": "npm run build:web",
+  "outputDirectory": "dist",
+  "devCommand": "expo start --web",
+  "framework": "other",
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "vercel/static-build",
+      "config": {
+        "outputDirectory": "dist"
+      }
+    }
+  ],
+  "routes": [{ "handle": "filesystem" }, { "src": "/.*", "dest": "/" }]
+}

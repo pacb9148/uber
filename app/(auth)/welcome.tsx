@@ -1,6 +1,6 @@
 import { router } from "expo-router";
 import { useRef, useState } from "react";
-import { Image, Text, TouchableOpacity, View } from "react-native";
+import { Image, Linking, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import Swiper from "react-native-swiper";
 
@@ -19,6 +19,16 @@ const Home = () => {
         <Text className="text-3xl font-JakartaExtraBold text-black text-center">
           YellowCab
         </Text>
+        <TouchableOpacity
+          onPress={() => Linking.openURL("https://github.com/amoschanda/uber")}
+          className="mt-2"
+          accessible={true}
+          accessibilityLabel="GitHub Repository"
+        >
+          <Text className="text-sm font-JakartaSemiBold text-black text-center underline">
+            GitHub Repository
+          </Text>
+        </TouchableOpacity>
       </View>
 
       <TouchableOpacity
