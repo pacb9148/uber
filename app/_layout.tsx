@@ -3,10 +3,15 @@ import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { useEffect } from "react";
+import { LogBox, Platform } from "react-native";
 import "react-native-reanimated";
-import { LogBox } from "react-native";
 
 import { tokenCache } from "@/lib/auth";
+
+// Load web polyfills if on web platform
+if (Platform.OS === "web") {
+  require("../web-polyfills");
+}
 
 // Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
