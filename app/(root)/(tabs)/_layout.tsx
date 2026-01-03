@@ -11,14 +11,14 @@ const TabIcon = ({
   focused: boolean;
 }) => (
   <View
-    className={`flex flex-row justify-center items-center rounded-full ${focused ? "bg-general-300" : ""}`}
+    className={`flex flex-row justify-center items-center rounded-full ${focused ? "bg-primary-600" : ""}`}
   >
     <View
-      className={`rounded-full w-12 h-12 items-center justify-center ${focused ? "bg-general-400" : ""}`}
+      className={`rounded-full w-12 h-12 items-center justify-center ${focused ? "bg-primary-500" : ""}`}
     >
       <Image
         source={source}
-        tintColor="white"
+        tintColor={focused ? "black" : "white"}
         resizeMode="contain"
         className="w-7 h-7"
       />
@@ -31,11 +31,11 @@ export default function Layout() {
     <Tabs
       initialRouteName="index"
       screenOptions={{
-        tabBarActiveTintColor: "white",
+        tabBarActiveTintColor: "black",
         tabBarInactiveTintColor: "white",
         tabBarShowLabel: false,
         tabBarStyle: {
-          backgroundColor: "#333333",
+          backgroundColor: "#000000",
           borderRadius: 50,
           paddingBottom: 0, // ios only
           overflow: "hidden",

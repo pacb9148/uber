@@ -103,16 +103,23 @@ const Home = () => {
         )}
         ListHeaderComponent={
           <>
-            <View className="flex flex-row items-center justify-between my-5">
-              <Text className="text-2xl font-JakartaExtraBold">
-                Welcome {user?.firstName}👋
-              </Text>
-              <TouchableOpacity
-                onPress={handleSignOut}
-                className="justify-center items-center w-10 h-10 rounded-full bg-white"
-              >
-                <Image source={icons.out} className="w-4 h-4" />
-              </TouchableOpacity>
+            <View className="bg-primary-500 -mx-5 px-5 py-6 mb-4">
+              <View className="flex flex-row items-center justify-between">
+                <View>
+                  <Text className="text-3xl font-JakartaExtraBold text-black">
+                    YellowCab
+                  </Text>
+                  <Text className="text-lg font-JakartaMedium text-black mt-1">
+                    Welcome {user?.firstName}👋
+                  </Text>
+                </View>
+                <TouchableOpacity
+                  onPress={handleSignOut}
+                  className="justify-center items-center w-10 h-10 rounded-full bg-black"
+                >
+                  <Image source={icons.out} className="w-4 h-4" />
+                </TouchableOpacity>
+              </View>
             </View>
 
             <GoogleTextInput
@@ -122,8 +129,11 @@ const Home = () => {
             />
 
             <>
-              <Text className="text-xl font-JakartaBold mt-5 mb-3">
+              <Text className="text-xl font-JakartaBold mt-5 mb-2">
                 Your current location
+              </Text>
+              <Text className="text-sm font-JakartaMedium text-gray-600 mb-3">
+                💡 Tap anywhere on the map to set your destination
               </Text>
               <View className="flex flex-row items-center bg-transparent h-[300px]">
                 <Map />

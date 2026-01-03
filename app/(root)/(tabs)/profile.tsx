@@ -13,7 +13,12 @@ const Profile = () => {
         className="px-5"
         contentContainerStyle={{ paddingBottom: 120 }}
       >
-        <Text className="text-2xl font-JakartaBold my-5">My profile</Text>
+        <View className="bg-primary-500 -mx-5 px-5 py-6 mb-4">
+          <Text className="text-3xl font-JakartaExtraBold text-black">
+            YellowCab
+          </Text>
+          <Text className="text-xl font-JakartaBold text-black mt-2">My Profile</Text>
+        </View>
 
         <View className="flex items-center justify-center my-5">
           <Image
@@ -21,7 +26,7 @@ const Profile = () => {
               uri: user?.externalAccounts[0]?.imageUrl ?? user?.imageUrl,
             }}
             style={{ width: 110, height: 110, borderRadius: 110 / 2 }}
-            className=" rounded-full h-[110px] w-[110px] border-[3px] border-white shadow-sm shadow-neutral-300"
+            className=" rounded-full h-[110px] w-[110px] border-[3px] border-primary-500 shadow-sm shadow-neutral-300"
           />
         </View>
 
