@@ -16,7 +16,7 @@ const FindRide = () => {
   } = useLocationStore();
 
   return (
-    <RideLayout title="Ride">
+    <RideLayout title="YellowCab - Find Ride">
       <View className="my-3">
         <Text className="text-lg font-JakartaSemiBold mb-3">From</Text>
 
@@ -30,7 +30,10 @@ const FindRide = () => {
       </View>
 
       <View className="my-3">
-        <Text className="text-lg font-JakartaSemiBold mb-3">To</Text>
+        <Text className="text-lg font-JakartaSemiBold mb-1">To</Text>
+        <Text className="text-sm font-JakartaMedium text-gray-500 mb-3">
+          💡 You can also tap on the map above to select destination
+        </Text>
 
         <GoogleTextInput
           icon={icons.map}

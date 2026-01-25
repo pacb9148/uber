@@ -122,6 +122,7 @@ declare interface LocationStore {
     longitude: number;
     address: string;
   }) => void;
+  clearDestination: () => void;
 }
 
 declare interface DriverStore {

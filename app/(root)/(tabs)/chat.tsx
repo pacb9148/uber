@@ -5,10 +5,15 @@ import { images } from "@/constants";
 
 const Chat = () => {
   return (
-    <SafeAreaView className="flex-1 bg-white p-5">
+    <SafeAreaView className="flex-1 bg-white">
       <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
-        <Text className="text-2xl font-JakartaBold">Chat</Text>
-        <View className="flex-1 h-fit flex justify-center items-center">
+        <View className="bg-primary-500 px-5 py-6 mb-4">
+          <Text className="text-3xl font-JakartaExtraBold text-black">
+            YellowCab
+          </Text>
+          <Text className="text-xl font-JakartaBold text-black mt-2">Chat</Text>
+        </View>
+        <View className="flex-1 h-fit flex justify-center items-center px-5">
           <Image
             source={images.message}
             alt="message"

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
-import { ActivityIndicator, Text, View } from "react-native";
-import MapView, { Marker, PROVIDER_DEFAULT } from "react-native-maps";
+import { ActivityIndicator, Text, View, Alert } from "react-native";
+import MapView, { Marker, PROVIDER_DEFAULT, MapPressEvent } from "react-native-maps";
 import MapViewDirections from "react-native-maps-directions";
 
 import { icons } from "@/constants";
@@ -10,6 +10,7 @@ import {
   calculateRegion,
   generateMarkersFromData,
 } from "@/lib/map";
+import { reverseGeocode } from "@/lib/geocoding";
 import { useDriverStore, useLocationStore } from "@/store";
 import { Driver, MarkerData } from "@/types/type";
 
@@ -21,11 +22,30 @@ const Map = () => {
     userLatitude,
     destinationLatitude,
     destinationLongitude,
+    setDestinationLocation,
   } = useLocationStore();
   const { selectedDriver, setDrivers } = useDriverStore();
 
   const { data: drivers, loading, error } = useFetch<Driver[]>("/(api)/driver");
   const [markers, setMarkers] = useState<MarkerData[]>([]);
+
+  const handleMapPress = async (event: MapPressEvent) => {
+    const { coordinate } = event.nativeEvent;
+    try {
+      const address = await reverseGeocode(
+        coordinate.latitude,
+        coordinate.longitude
+      );
+      setDestinationLocation({
+        latitude: coordinate.latitude,
+        longitude: coordinate.longitude,
+        address,
+      });
+    } catch (error) {
+      Alert.alert("Error", "Failed to get address for selected location");
+      console.error("Reverse geocoding error:", error);
+    }
+  };
 
   useEffect(() => {
     if (Array.isArray(drivers)) {
@@ -90,6 +110,7 @@ const Map = () => {
       initialRegion={region}
       showsUserLocation={true}
       userInterfaceStyle="light"
+      onPress={handleMapPress}
     >
       {markers.map((marker, index) => (
         <Marker
@@ -126,8 +147,8 @@ const Map = () => {
               longitude: destinationLongitude,
             }}
             apikey={directionsAPI!}
-            strokeColor="#0286FF"
-            strokeWidth={2}
+            strokeColor="#FFD700"
+            strokeWidth={4}
           />
         </>
       )}

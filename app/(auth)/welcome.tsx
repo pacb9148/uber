@@ -1,6 +1,6 @@
 import { router } from "expo-router";
 import { useRef, useState } from "react";
-import { Image, Text, TouchableOpacity, View } from "react-native";
+import { Image, Linking, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import Swiper from "react-native-swiper";
 
@@ -15,11 +15,27 @@ const Home = () => {
 
   return (
     <SafeAreaView className="flex h-full items-center justify-between bg-white">
+      <View className="w-full bg-primary-500 px-5 py-6">
+        <Text className="text-3xl font-JakartaExtraBold text-black text-center">
+          YellowCab
+        </Text>
+        <TouchableOpacity
+          onPress={() => Linking.openURL("https://github.com/amoschanda/uber")}
+          className="mt-2"
+          accessible={true}
+          accessibilityLabel="GitHub Repository"
+        >
+          <Text className="text-sm font-JakartaSemiBold text-black text-center underline">
+            GitHub Repository
+          </Text>
+        </TouchableOpacity>
+      </View>
+
       <TouchableOpacity
         onPress={() => {
           router.replace("/(auth)/sign-up");
         }}
-        className="w-full flex justify-end items-end p-5"
+        className="absolute top-24 right-5 z-10"
       >
         <Text className="text-black text-md font-JakartaBold">Skip</Text>
       </TouchableOpacity>
@@ -31,7 +47,7 @@ const Home = () => {
           <View className="w-[32px] h-[4px] mx-1 bg-[#E2E8F0] rounded-full" />
         }
         activeDot={
-          <View className="w-[32px] h-[4px] mx-1 bg-[#0286FF] rounded-full" />
+          <View className="w-[32px] h-[4px] mx-1 bg-primary-500 rounded-full" />
         }
         onIndexChanged={(index) => setActiveIndex(index)}
       >

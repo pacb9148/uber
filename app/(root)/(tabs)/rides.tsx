@@ -46,7 +46,12 @@ const Rides = () => {
         )}
         ListHeaderComponent={
           <>
-            <Text className="text-2xl font-JakartaBold my-5">All Rides</Text>
+            <View className="bg-primary-500 -mx-5 px-5 py-6 mb-4">
+              <Text className="text-3xl font-JakartaExtraBold text-black">
+                YellowCab
+              </Text>
+              <Text className="text-xl font-JakartaBold text-black mt-2">All Rides</Text>
+            </View>
           </>
         }
       />

@@ -85,6 +85,11 @@ const SignUp = () => {
     <ScrollView className="flex-1 bg-white">
       <View className="flex-1 bg-white">
         <View className="relative w-full h-[250px]">
+          <View className="absolute top-0 left-0 right-0 bg-primary-500 px-5 py-6 z-10">
+            <Text className="text-3xl font-JakartaExtraBold text-black text-center">
+              YellowCab
+            </Text>
+          </View>
           <Image source={images.signUpCar} className="z-0 w-full h-[250px]" />
           <Text className="text-2xl text-black font-JakartaSemiBold absolute bottom-5 left-5">
             Create Your Account
