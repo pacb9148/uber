@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Payments Booking"
+  short_description: "Move Stripe e booking para fluxo backend server-side com Supabase"
+  default_prompt: "Use $jbfullstack para mover pagamentos Stripe e criacao de corrida para Edge Functions e backend server-side, garantindo que booking so exista apos pagamento confirmado."

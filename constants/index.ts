@@ -74,23 +74,23 @@ export const icons = {
 export const onboarding = [
   {
     id: 1,
-    title: "The perfect ride is just a tap away!",
+    title: "Seu trajeto comeca com o MacuxiGO",
     description:
-      "Your journey begins with Ryde. Find your ideal ride effortlessly.",
+      "Encontre corridas urbanas com previsao clara e um fluxo simples de reserva.",
     image: images.onboarding1,
   },
   {
     id: 2,
-    title: "Best car in your hands with Ryde",
+    title: "Escolha a melhor opcao para o seu percurso",
     description:
-      "Discover the convenience of finding your perfect ride with Ryde",
+      "Compare tempo estimado e valor em uma experiencia pensada para mobilidade regional.",
     image: images.onboarding2,
   },
   {
     id: 3,
-    title: "Your ride, your way. Let's go!",
+    title: "Reserve, pague e acompanhe a corrida",
     description:
-      "Enter your destination, sit back, and let us take care of the rest.",
+      "Defina origem e destino, confirme o pagamento e siga com mais previsibilidade.",
     image: images.onboarding3,
   },
 ];

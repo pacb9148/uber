@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Fullstack Mobile"
+  short_description: "Expo, Supabase, Stripe e Postgres para mobile"
+  default_prompt: "Use $jbfullstack para implementar uma feature mobile full stack com Expo, Supabase, Stripe, PostgreSQL, Maps e Zustand."

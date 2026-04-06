@@ -14,7 +14,7 @@ const DriverCard = ({ item, selected, setSelected }: DriverCardProps) => {
       } flex flex-row items-center justify-between py-5 px-3 rounded-xl`}
     >
       <Image
-        source={{ uri: item.profile_image_url }}
+        source={item.profile_image_url ? { uri: item.profile_image_url } : icons.profile}
         className="w-14 h-14 rounded-full"
       />
 
@@ -24,7 +24,7 @@ const DriverCard = ({ item, selected, setSelected }: DriverCardProps) => {
 
           <View className="flex flex-row items-center space-x-1 ml-2">
             <Image source={icons.star} className="w-3.5 h-3.5" />
-            <Text className="text-sm font-JakartaRegular">4</Text>
+            <Text className="text-sm font-JakartaRegular">{item.rating}</Text>
           </View>
         </View>
 
@@ -55,7 +55,7 @@ const DriverCard = ({ item, selected, setSelected }: DriverCardProps) => {
       </View>
 
       <Image
-        source={{ uri: item.car_image_url }}
+        source={item.car_image_url ? { uri: item.car_image_url } : icons.profile}
         className="h-14 w-14"
         resizeMode="contain"
       />

@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Supabase Data"
+  short_description: "Migra leituras do app para views e queries Supabase"
+  default_prompt: "Use $jbfullstack para cortar leituras legadas de API e mover o app Expo para consultas Supabase em drivers, historico, stores e mapeamento de tipos."

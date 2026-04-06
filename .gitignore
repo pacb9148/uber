@@ -21,3 +21,10 @@ expo-env.d.ts
 
 # env
 .env
+
+# Quarantine/backup node_modules
+node_modules_*/
+.npm-cache-local/
+
+# Supabase local
+supabase/.temp/

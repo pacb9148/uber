@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Verification"
+  short_description: "Valida integracao, smoke flow e consistencia do plano"
+  default_prompt: "Use $jbfullstack para revisar integracao final, validar criterios de aceite, registrar riscos de ambiente e atualizar status das fases executadas."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Node Environment"
+  short_description: "Recupera ambiente Node/npm e valida lint/typecheck"
+  default_prompt: "Atue como especialista de tooling Node: estabilize npm/node_modules, resolva falhas de instalacao e execute lint + tsc com relatorio objetivo."

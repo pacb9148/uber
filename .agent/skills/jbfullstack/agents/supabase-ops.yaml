@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Supabase Ops"
+  short_description: "Deploy de migration e Edge Functions no projeto Supabase"
+  default_prompt: "Atue como especialista de operacoes Supabase: verifique prerequisitos de CLI, login, project ref, aplique migrations e publique Edge Functions com rastreabilidade."

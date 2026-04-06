@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Legacy Cleanup"
+  short_description: "Remove pontes legadas e contratos obsoletos apos cutover"
+  default_prompt: "Use $jbfullstack para aposentar APIs, tipos e adaptadores herdados quando a migracao Supabase ou Stripe ja tiver fechado o fluxo principal."

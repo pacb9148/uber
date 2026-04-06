@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB QA E2E"
+  short_description: "Valida fluxo real auth, driver, pagamento e booking"
+  default_prompt: "Atue como QA funcional: execute checklist ponta a ponta do app em ambiente real, documente evidencias, bloqueios e criterios de aceite."

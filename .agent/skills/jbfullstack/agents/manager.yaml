@@ -1,0 +1,4 @@
+interface:
+  display_name: "JB Fullstack Manager"
+  short_description: "Orquestra agentes Expo, Supabase e Stripe sem conflito de write-set"
+  default_prompt: "Use $jbfullstack para coordenar agentes por write-set, dividir fases em paralelo, atualizar o plano de acao e integrar entregas sem sobreposicao de arquivos."

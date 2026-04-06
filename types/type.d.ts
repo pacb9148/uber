@@ -1,22 +1,24 @@
 import { TextInputProps, TouchableOpacityProps } from "react-native";
 
 declare interface Driver {
-  id: number;
+  id: string;
   first_name: string;
   last_name: string;
-  profile_image_url: string;
-  car_image_url: string;
+  profile_image_url: string | null;
+  car_image_url: string | null;
   car_seats: number;
   rating: number;
+  current_latitude?: number | null;
+  current_longitude?: number | null;
 }
 
 declare interface MarkerData {
   latitude: number;
   longitude: number;
-  id: number;
+  id: string;
   title: string;
-  profile_image_url: string;
-  car_image_url: string;
+  profile_image_url: string | null;
+  car_image_url: string | null;
   car_seats: number;
   rating: number;
   first_name: string;
@@ -29,11 +31,12 @@ declare interface MapProps {
   destinationLatitude?: number;
   destinationLongitude?: number;
   onDriverTimesCalculated?: (driversWithTimes: MarkerData[]) => void;
-  selectedDriver?: number | null;
+  selectedDriver?: string | null;
   onMapReady?: () => void;
 }
 
 declare interface Ride {
+  ride_id?: string;
   origin_address: string;
   destination_address: string;
   origin_latitude: number;
@@ -43,13 +46,18 @@ declare interface Ride {
   ride_time: number;
   fare_price: number;
   payment_status: string;
-  driver_id: number;
+  ride_status?: string;
+  driver_id: string | null;
   user_id: string;
   created_at: string;
   driver: {
+    driver_id?: string | null;
     first_name: string;
     last_name: string;
+    profile_image_url?: string | null;
+    car_image_url?: string | null;
     car_seats: number;
+    rating?: number;
   };
 }
 
@@ -93,7 +101,7 @@ declare interface PaymentProps {
   fullName: string;
   email: string;
   amount: string;
-  driverId: number;
+  driverId: string;
   rideTime: number;
 }
 
@@ -126,14 +134,14 @@ declare interface LocationStore {
 
 declare interface DriverStore {
   drivers: MarkerData[];
-  selectedDriver: number | null;
-  setSelectedDriver: (driverId: number) => void;
+  selectedDriver: string | null;
+  setSelectedDriver: (driverId: string) => void;
   setDrivers: (drivers: MarkerData[]) => void;
   clearSelectedDriver: () => void;
 }
 
 declare interface DriverCardProps {
   item: MarkerData;
-  selected: number;
+  selected: string | null;
   setSelected: () => void;
 }

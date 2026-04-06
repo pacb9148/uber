@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "uber",
-    "slug": "uber",
+    "name": "MacuxiGO",
+    "slug": "macuxigo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
+    "scheme": "macuxigo",
     "userInterfaceStyle": "automatic",
     "splash": {
       "image": "./assets/images/splash.png",
@@ -30,7 +30,7 @@
       [
         "expo-router",
         {
-          "origin": "https://uber.dev/"
+          "origin": "https://app.macuxigo.local"
         }
       ]
     ],
